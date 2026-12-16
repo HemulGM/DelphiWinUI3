@@ -1,2 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<BorlandProject/>
+<BorlandProject>
+	<ActiveMobileDevice>
+		<NoProfile Android64="A7QXVB1A05007328" Android="A7QXVB1A05007328"/>
+	</ActiveMobileDevice>
+</BorlandProject>
