@@ -88,6 +88,7 @@ type
     procedure SetTitleControls(const Value: TArray<TControl>);
     procedure SetPropSystemBackdropType(const Value: TWindowBackdropType);
     procedure SetAutoScrollToFocused(const Value: Boolean);
+    procedure SetFocusMode(const Value: Boolean);
     procedure SetFocusHighlight(const Value: Boolean);
     class function GetIsDark: Boolean; static;
     procedure SetWindowCaptionColorInternal(const Value: TColor);
@@ -160,6 +161,7 @@ type
     /// Enables/disables the highlight of the control in focus when using the keyboard (Tab)
     /// </summary>
     property FocusHighlight: Boolean read FFocusHighlight write SetFocusHighlight;
+    property FocusMode: Boolean read FModeFocus write SetFocusMode;
     property FocusStyle: TStrokeBrush read FFocusStyle;
     property FocusXRadius: Single read FFocusXRadius write SetFocusXRadius;
     property FocusYRadius: Single read FFocusYRadius write SetFocusYRadius;
@@ -837,6 +839,15 @@ end;
 procedure TWinUIForm.SetFocusCornerType(const Value: TCornerType);
 begin
   FFocusCornerType := Value;
+end;
+
+procedure TWinUIForm.SetFocusMode(const Value: Boolean);
+begin
+  if FModeFocus <> Value then
+  begin
+    FModeFocus := Value;
+    Invalidate;
+  end;
 end;
 
 procedure TWinUIForm.SetFocusHighlight(const Value: Boolean);
