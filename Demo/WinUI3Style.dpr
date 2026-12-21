@@ -7,7 +7,6 @@ uses
   FMX.Skia,
   {$ENDIF }
   FMX.Types,
-  FMX.Graphics,
   FMX.Platform,
   WinUI3.Main in 'WinUI3.Main.pas' {FormMain},
   WinUI3.Gallery in 'WinUI3.Gallery.pas' {FormGallery},
@@ -43,7 +42,11 @@ uses
   WinUI3.Style in '..\Sources\WinUI3.Style.pas',
   WinUI3.DM in 'WinUI3.DM.pas' {DataModuleRes: TDataModule},
   WinUI3.MultiView.CustomPresentation in 'WinUI3.MultiView.CustomPresentation.pas',
-  WinUI3.Utils in '..\Sources\WinUI3.Utils.pas';
+  WinUI3.Utils in '..\Sources\WinUI3.Utils.pas',
+  //FMX.Controls in '..\..\..\FMXImprove\group-opacity\sources\fmx\FMX.Controls.pas',
+  //FMX.Graphics in '..\..\..\FMXImprove\group-opacity\sources\fmx\FMX.Graphics.pas',
+  //FMXImprove.GroupOpacity.Context in '..\..\..\FMXImprove\group-opacity\sources\FMXImprove.GroupOpacity.Context.pas',
+  FMX.TreeView in '..\..\..\FMXImprove\sources\fmx\FMX.TreeView.pas';
 
 {$R *.res}
 

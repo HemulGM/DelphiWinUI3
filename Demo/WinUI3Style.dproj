@@ -4,12 +4,11 @@
         <ProjectVersion>20.4</ProjectVersion>
         <FrameworkType>FMX</FrameworkType>
         <Base>True</Base>
-        <Config Condition="'$(Config)'==''">Debug</Config>
-        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <Config Condition="'$(Config)'==''">Release</Config>
+        <Platform Condition="'$(Platform)'==''">Linux64</Platform>
         <TargetedPlatforms>693395</TargetedPlatforms>
         <AppType>Application</AppType>
         <MainSource>WinUI3Style.dpr</MainSource>
-        <ProjectName Condition="'$(ProjectName)'==''">WinUI3Style</ProjectName>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
         <Base>true</Base>
@@ -329,7 +328,6 @@
             <Form>FormGallery</Form>
         </DCCReference>
         <DCCReference Include="WinUI3.NotifyDemo.pas"/>
-        <DCCReference Include="..\Fixes\D13\FMX.Platform.Win.pas"/>
         <DCCReference Include="WinUI3.Frame.Dialog.Test.pas">
             <Form>FrameTestDialog</Form>
             <DesignClass>TFrame</DesignClass>
@@ -394,6 +392,7 @@
         </DCCReference>
         <DCCReference Include="WinUI3.MultiView.CustomPresentation.pas"/>
         <DCCReference Include="..\Sources\WinUI3.Utils.pas"/>
+        <DCCReference Include="..\..\..\FMXImprove\sources\fmx\FMX.TreeView.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
@@ -797,6 +796,12 @@
                     </Platform>
                 </DeployFile>
                 <DeployFile LocalName="Win32\Debug\WinUI3Style.exe" Configuration="Debug" Class="ProjectOutput">
+                    <Platform Name="Win32">
+                        <RemoteName>WinUI3Style.exe</RemoteName>
+                        <Overwrite>true</Overwrite>
+                    </Platform>
+                </DeployFile>
+                <DeployFile LocalName="Win32\Release\WinUI3Style.exe" Configuration="Release" Class="ProjectOutput">
                     <Platform Name="Win32">
                         <RemoteName>WinUI3Style.exe</RemoteName>
                         <Overwrite>true</Overwrite>

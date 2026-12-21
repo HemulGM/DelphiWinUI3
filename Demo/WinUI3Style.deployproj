@@ -4,8 +4,8 @@
         <ProjectFileVersion>12</ProjectFileVersion>
     </ProjectExtensions>
     <PropertyGroup>
-        <DeviceId Condition="'$(Platform)'=='Android'"/>
-        <DeviceId Condition="'$(Platform)'=='Android64'"/>
+        <DeviceId Condition="'$(Platform)'=='Android'">A7QXVB1A05007328</DeviceId>
+        <DeviceId Condition="'$(Platform)'=='Android64'">A7QXVB1A05007328</DeviceId>
         <DeviceId Condition="'$(Platform)'=='iOSDevice64'"/>
         <DeviceId Condition="'$(Platform)'=='iOSSimARM64'"/>
     </PropertyGroup>
@@ -109,6 +109,16 @@
             <Overwrite>True</Overwrite>
         </DeployFile>
         <DeployFile Include="Win32\Debug\WinUI3Style.exe" Condition="'$(Config)'=='Debug'">
+            <RemoteDir>WinUI3Style\</RemoteDir>
+            <RemoteName>WinUI3Style.exe</RemoteName>
+            <DeployClass>ProjectOutput</DeployClass>
+            <Operation>0</Operation>
+            <LocalCommand/>
+            <RemoteCommand/>
+            <Overwrite>True</Overwrite>
+            <Required>True</Required>
+        </DeployFile>
+        <DeployFile Include="Win32\Release\WinUI3Style.exe" Condition="'$(Config)'=='Release'">
             <RemoteDir>WinUI3Style\</RemoteDir>
             <RemoteName>WinUI3Style.exe</RemoteName>
             <DeployClass>ProjectOutput</DeployClass>
@@ -526,6 +536,16 @@
             <RemoteDir>WinUI3Style\</RemoteDir>
             <RemoteName>libsk4d.so</RemoteName>
             <DeployClass>Skia</DeployClass>
+            <Operation>1</Operation>
+            <LocalCommand/>
+            <RemoteCommand/>
+            <Overwrite>True</Overwrite>
+            <Required>True</Required>
+        </DeployFile>
+        <DeployFile Include="Linux64\Release\WinUI3Style" Condition="'$(Config)'=='Release'">
+            <RemoteDir>WinUI3Style\</RemoteDir>
+            <RemoteName>WinUI3Style</RemoteName>
+            <DeployClass>ProjectOutput</DeployClass>
             <Operation>1</Operation>
             <LocalCommand/>
             <RemoteCommand/>

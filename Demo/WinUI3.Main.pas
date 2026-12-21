@@ -1211,6 +1211,7 @@ type
     PathLabel7: TPathLabel;
     BindNavigator2: TBindNavigator;
     CheckBoxCustomAccent: TCheckBox;
+    Memo5: TMemo;
     procedure VertScrollBoxCaruselViewportPositionChange(Sender: TObject; const OldViewportPosition, NewViewportPosition: TPointF; const ContentSizeChanged: Boolean);
     procedure TabItemAddClick(Sender: TObject);
     procedure ColorComboBox1Change(Sender: TObject);
